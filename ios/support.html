@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PicklePoint support</title>
+<meta name="description" content="Help and answers for PicklePoint, the pickleball scorekeeper for iPhone, iPad and Apple Watch.">
+<style>
+  :root {
+    --background: #EEF0F3; --surface: #FFFFFF; --ink: #000000; --ink2: #5A606B; --line: #D3D7DD;
+    --court: #1E5AA8; --surround: #2E7D4F; --accent: #1E5AA8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --background: #000000; --surface: #15171A; --ink: #FFFFFF; --ink2: #A2A8B2; --line: #2A2D32;
+            --court: #173F78; --surround: #1E5536; --accent: #78ABF5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--ink);
+         font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  a { color: var(--accent); }
+  .court { background: var(--surround); padding: 16px; }
+  .court-inner { background: var(--court); border: 3px solid #fff; border-radius: 8px; color: #fff;
+                 max-width: 760px; margin: 0 auto; padding: 32px 28px; position: relative; overflow: hidden; }
+  .court-inner::after { content: ""; position: absolute; top: 0; bottom: 0; left: 62%; border-left: 3px solid #fff; }
+  .court-inner > * { position: relative; z-index: 1; max-width: 56%; }
+  h1 { font-family: "SF Pro Display", -apple-system, sans-serif; font-stretch: condensed; font-weight: 800;
+       font-size: 44px; line-height: 1.05; margin: 0 0 8px; letter-spacing: -0.5px; }
+  .court p { margin: 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h2 { font-stretch: condensed; font-size: 24px; margin: 32px 0 12px; }
+  .group { background: var(--surface); border-radius: 14px; padding: 4px 20px; }
+  details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  details:last-child { border-bottom: 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  details p, details ul { color: var(--ink2); margin: 8px 0 0; }
+  .contact { background: var(--surface); border-radius: 14px; padding: 20px; }
+  .muted { color: var(--ink2); font-size: 15px; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 20px 48px; }
+  @media (max-width: 560px) { .court-inner > * { max-width: 100%; } .court-inner::after { display: none; } h1 { font-size: 36px; } }
+</style>
+</head>
+<body>
+<header class="court">
+  <div class="court-inner">
+    <h1>PicklePoint support</h1>
+    <p>Pickleball scorekeeping for iPhone, iPad and Apple Watch.</p>
+  </div>
+</header>
+
+<main>
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email <a href="mailto:puttapakalabs@gmail.com">puttapakalabs@gmail.com</a> with your device, iOS or watchOS version and what happened. We usually reply within a few days.</p>
+  </div>
+
+  <h2>Questions</h2>
+  <div class="group">
+    <details open>
+      <summary>How do I score a game?</summary>
+      <p>On the Score tab, tap New match, enter the names, choose the rules and tap Start match. Tap Point when the serving team wins the rally and Fault when it loses. PicklePoint moves the server, keeps the score and shows the call, like 4–2–1.</p>
+    </details>
+    <details>
+      <summary>I tapped the wrong button. How do I fix it?</summary>
+      <p>Tap Undo to take back the last rally. For an older mistake, open the Rally log, tap the rally and change who won it. The score after it is worked out again.</p>
+    </details>
+    <details>
+      <summary>Which scoring rules are supported?</summary>
+      <p>Side-out and rally scoring, singles and doubles. Built-in rules: Rec 11, Long game 15, Rally to 21 and Quick rally 11.</p>
+    </details>
+    <details>
+      <summary>How does the Apple Watch app work?</summary>
+      <p>Install PicklePoint on your iPhone and it is offered on your paired Apple Watch. On the watch, tap New match, then tap the half of the screen for the team that won each rally. Turn the Digital Crown back to undo. A match started on either device shows live on the other, and finished games are saved to your iPhone.</p>
+    </details>
+    <details>
+      <summary>The watch says the iPhone isn't nearby.</summary>
+      <p>Open PicklePoint on the iPhone and keep both devices close with Bluetooth on. You can keep scoring on the watch meanwhile; finished games are sent when the iPhone is back in range.</p>
+    </details>
+    <details>
+      <summary>Can I turn off the spoken score or the vibrations?</summary>
+      <p>Yes. Go to Me, then During a match, and turn off Speak the score or Haptics.</p>
+    </details>
+    <details>
+      <summary>The screen is hard to read in the sun.</summary>
+      <p>Go to Me, then Display, and choose Outdoor. It uses solid, high-contrast colours. Court Mode (the button at the top right while scoring) makes the score as big as the screen allows.</p>
+    </details>
+    <details>
+      <summary>How are my stats counted?</summary>
+      <p>Me shows the stats for the name you enter under You. If you leave it blank, the first Team 1 player of each match counts as you. People shows every player's record.</p>
+    </details>
+    <details>
+      <summary>Where are my matches stored? Is there a backup?</summary>
+      <p>Matches are stored only on your device. PicklePoint has no account and no cloud copy. Your device backup (iCloud Backup or a computer backup) includes the app's data.</p>
+    </details>
+    <details>
+      <summary>Does PicklePoint need the internet or an account?</summary>
+      <p>No. It works fully offline, with no sign-in, no ads and no analytics.</p>
+    </details>
+    <details>
+      <summary>Does it work on iPad with a keyboard?</summary>
+      <p>Yes. Left or right arrow: that team won the rally. Space: Point. F: Fault. Command-Z: Undo.</p>
+    </details>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>PicklePoint doesn't collect any data. Read the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+
+<footer>
+  <p class="muted">PicklePoint for iOS, iPadOS and watchOS. Requires iOS 26, iPadOS 26 or watchOS 26.</p>
+</footer>
+</body>
+</html>
